@@ -5,13 +5,13 @@
 class FilesCli < Formula
   desc "Files.com command-line interface"
   homepage "https://files.com/"
-  version "2.15.695"
+  version "2.15.696"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Files-com/files-cli/releases/download/v2.15.695/files-cli_macOS_64bit.tar.gz"
-      sha256 "e14840ecc59363023b1f4190e02f9c009049842f46460c8b9e7eb4538e022327"
+      url "https://github.com/Files-com/files-cli/releases/download/v2.15.696/files-cli_macOS_64bit.tar.gz"
+      sha256 "bcb605c9799c5132edf6a2e8bdec1d8e9051260dd2adb9d1850487954757183d"
 
       define_method(:install) do
         @last_version = JSON.parse(`brew info files-cli --json`, symbolize_names: true).first[:linked_keg] rescue nil
@@ -22,8 +22,8 @@ class FilesCli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Files-com/files-cli/releases/download/v2.15.695/files-cli_macOS_arm64.tar.gz"
-      sha256 "1171ee646737ce41d1e630f8f52dffddf1a7b51d044fe949f122a29dd7e72bd6"
+      url "https://github.com/Files-com/files-cli/releases/download/v2.15.696/files-cli_macOS_arm64.tar.gz"
+      sha256 "f6f9414b7926216508de2e442905f18ae9904f27989826f54446942f77f3c118"
 
       define_method(:install) do
         @last_version = JSON.parse(`brew info files-cli --json`, symbolize_names: true).first[:linked_keg] rescue nil
@@ -37,8 +37,8 @@ class FilesCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Files-com/files-cli/releases/download/v2.15.695/files-cli_linux_64bit.tar.gz"
-      sha256 "def814319b332eef0cce62073f43f5120b12709641af536250b6db5d88958e07"
+      url "https://github.com/Files-com/files-cli/releases/download/v2.15.696/files-cli_linux_64bit.tar.gz"
+      sha256 "574e3240a5a559987063a465a60bf37f9ef977be709bd4bfee2fff2da8e8aa93"
       define_method(:install) do
         @last_version = JSON.parse(`brew info files-cli --json`, symbolize_names: true).first[:linked_keg] rescue nil
         bin.install "files-cli"
@@ -48,8 +48,8 @@ class FilesCli < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/Files-com/files-cli/releases/download/v2.15.695/files-cli_linux_arm6.tar.gz"
-      sha256 "911d6a05d0b2d80d9d091aacc7cbf0840ae1ab575b49a7624a292abe14fe8f6c"
+      url "https://github.com/Files-com/files-cli/releases/download/v2.15.696/files-cli_linux_arm6.tar.gz"
+      sha256 "caecd899943d29ff1035a9799a2c999f99b7ea53691c911e8e733ba253c74df4"
       define_method(:install) do
         @last_version = JSON.parse(`brew info files-cli --json`, symbolize_names: true).first[:linked_keg] rescue nil
         bin.install "files-cli"
@@ -59,8 +59,8 @@ class FilesCli < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Files-com/files-cli/releases/download/v2.15.695/files-cli_linux_arm64.tar.gz"
-      sha256 "545ab593f02ca1fb17adec9e1cc5182dd1abb5cc02f51c7ba97163a800a2e732"
+      url "https://github.com/Files-com/files-cli/releases/download/v2.15.696/files-cli_linux_arm64.tar.gz"
+      sha256 "92ecfc92fb77c6448c686b632afeaf756b6af4b7e7d6816fa07a2f41baec9995"
       define_method(:install) do
         @last_version = JSON.parse(`brew info files-cli --json`, symbolize_names: true).first[:linked_keg] rescue nil
         bin.install "files-cli"
